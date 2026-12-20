@@ -1,5 +1,5 @@
 {
-  "backupDate": "2026-12-20T09:55:35.718Z",
+  "backupDate": "2026-12-20T19:47:15.843Z",
   "systemVersion": "1.0.0",
   "database": "neondb",
   "tables": {
@@ -23247,6 +23247,24 @@
         "activo": true
       },
       {
+        "id": "1299e439-5c83-49c1-9521-76e21cb94364",
+        "nombre": "Reynier Tamayo",
+        "especialidad": "General (Usuario CRM)",
+        "telefono": "",
+        "correo": "laurensmaclaren6@gmail.com",
+        "fechaIngreso": "2026-08-15T00:00:00.000Z",
+        "activo": true
+      },
+      {
+        "id": "230c4e37-9030-4278-a4dc-b8ffa8c711d1",
+        "nombre": "SAMUEL BRIONES",
+        "especialidad": "General (Usuario CRM)",
+        "telefono": "N/A",
+        "correo": "choperlost@gmail.com",
+        "fechaIngreso": "2026-11-18T18:17:17.341Z",
+        "activo": true
+      },
+      {
         "id": "46c93595-31c4-412a-ba4b-93888922ae80",
         "nombre": "ABEL GOMEZ",
         "especialidad": "General (Usuario CRM)",
@@ -23281,24 +23299,6 @@
         "correo": "tecnico.prueba@crmmotos.com",
         "fechaIngreso": "2026-10-03T06:31:12.469Z",
         "activo": false
-      },
-      {
-        "id": "1299e439-5c83-49c1-9521-76e21cb94364",
-        "nombre": "Reynier Tamayo",
-        "especialidad": "General (Usuario CRM)",
-        "telefono": "",
-        "correo": "laurensmaclaren6@gmail.com",
-        "fechaIngreso": "2026-08-15T00:00:00.000Z",
-        "activo": true
-      },
-      {
-        "id": "230c4e37-9030-4278-a4dc-b8ffa8c711d1",
-        "nombre": "SAMUEL BRIONES",
-        "especialidad": "General (Usuario CRM)",
-        "telefono": "N/A",
-        "correo": "choperlost@gmail.com",
-        "fechaIngreso": "2026-11-18T18:17:17.341Z",
-        "activo": true
       }
     ],
     "refacciones": [
@@ -61676,6 +61676,15 @@
         "registroId": "ead1f262-586a-4577-a557-272c13c99246",
         "detalles": "Modificación de orden: OS-2026-0420",
         "fecha": "2026-12-19T22:49:20.218Z"
+      },
+      {
+        "id": "bef5f998-7a29-4ca0-889e-4c2f2769bb21",
+        "usuarioId": "a3b4b8ed-593a-474d-bc2b-2abddeffe98b",
+        "accion": "UPDATE",
+        "tablaAfectada": "citas",
+        "registroId": "f8032164-bf38-4321-b925-239382c35682",
+        "detalles": "Cita actualizada: CTA-065 Estado: Confirmada",
+        "fecha": "2026-12-20T18:36:31.326Z"
       }
     ],
     "cotizaciones": [
